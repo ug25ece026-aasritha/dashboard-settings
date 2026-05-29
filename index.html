@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Settings</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  padding:20px;
+}
+
+/* HEADING */
+
+h1{
+  color:#38bdf8;
+  margin-bottom:30px;
+  font-size:45px;
+}
+
+/* SETTINGS CONTAINER */
+
+.settings-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:25px;
+}
+
+/* SETTING CARD */
+
+.setting-card{
+  background:#1e293b;
+  padding:25px;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.setting-card:hover{
+  background:#334155;
+  transform:translateY(-5px);
+}
+
+.setting-card h2{
+  color:#38bdf8;
+  margin-bottom:15px;
+}
+
+.setting-card p{
+  margin-bottom:20px;
+  line-height:25px;
+}
+
+/* BUTTON */
+
+.setting-card button{
+  padding:12px 25px;
+  border:none;
+  border-radius:10px;
+  background:#38bdf8;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.setting-card button:hover{
+  background:#0ea5e9;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  h1{
+    font-size:35px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Dashboard Settings</h1>
+
+<div class="settings-container">
+
+<div class="setting-card">
+  <h2>Profile Settings</h2>
+  <p>Manage admin profile information and account details.</p>
+  <button>Edit</button>
+</div>
+
+<div class="setting-card">
+  <h2>Notification Settings</h2>
+  <p>Enable or disable dashboard notifications and alerts.</p>
+  <button>Open</button>
+</div>
+
+<div class="setting-card">
+  <h2>Theme Settings</h2>
+  <p>Change dashboard appearance between dark and light themes.</p>
+  <button>Change</button>
+</div>
+
+<div class="setting-card">
+  <h2>Password Settings</h2>
+  <p>Update and secure your dashboard password.</p>
+  <button>Update</button>
+</div>
+
+<div class="setting-card">
+  <h2>Attendance Settings</h2>
+  <p>Configure attendance limits and warning percentages.</p>
+  <button>Manage</button>
+</div>
+
+<div class="setting-card">
+  <h2>Course Settings</h2>
+  <p>Add or manage available college courses and departments.</p>
+  <button>View</button>
+</div>
+
+</div>
+
+</body>
+</html>
